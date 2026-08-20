@@ -1,0 +1,54 @@
+{
+    "show_alias": {
+        "type": "bool",
+        "description": "显示命令别名",
+        "hint": "是否在图片中显示命令的别名",
+        "default": true
+    },
+    "show_plugin_desc": {
+        "type": "bool",
+        "description": "显示插件描述",
+        "hint": "是否在图片中显示插件的描述信息",
+        "default": true
+    },
+    "fallback_text": {
+        "type": "bool",
+        "description": "允许降级纯文本",
+        "hint": "HTML 渲染失败时是否降级为纯文本图片",
+        "default": true
+    },
+    "exclude_plugins": {
+        "type": "list",
+        "description": "屏蔽的插件列表",
+        "hint": "输入要屏蔽的插件名称（如 builtin_commands），每个插件一行",
+        "default": ["builtin_commands"],
+        "items": {
+            "type": "string",
+            "description": "插件名称"
+        }
+    },
+    "display_mode": {
+        "type": "string",
+        "description": "显示模式",
+        "hint": "paged=分页显示（默认，避免截切），full=完整显示在一页",
+        "options": ["paged", "full"],
+        "default": "paged"
+    },
+    "plugins_per_page": {
+        "type": "int",
+        "description": "每页插件数",
+        "hint": "分页模式下每页显示多少个插件（分页模式生效）",
+        "default": 12
+    },
+    "background_image": {
+        "type": "string",
+        "description": "背景图片路径",
+        "hint": "填写本地图片的绝对路径，如 /home/user/bg.png（留空使用默认蓝绿渐变）"
+    },
+    "background_opacity": {
+        "type": "float",
+        "description": "背景不透明度",
+        "hint": "背景图片的不透明度（0.0-1.0），越小越透明",
+        "default": 0.3
+    }
+}

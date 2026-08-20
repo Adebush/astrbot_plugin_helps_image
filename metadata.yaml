@@ -1,0 +1,17 @@
+name: astrbot_plugin_helps_image
+display_name: 插件命令列表图片
+short_desc: 输入 helps 渲染所有插件命令列表为图片
+desc: "检测到 helps 指令或通过 LLM 工具调用时，自动收集所有已注册插件的命令列表并渲染为图片。不同插件以卡片形式分隔，每个命令下方附有描述说明。"
+version: v1.6.0
+author: bush
+repo: ""
+logo_path: logo.png
+astrbot_version: ">=4.15.0"
+support_platforms:
+  - aiocqhttp
+  - qqofficial
+  - telegram
+  - lark
+tags:
+  - 工具
+  - 信息
